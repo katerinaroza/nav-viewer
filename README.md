@@ -54,17 +54,6 @@ Then open your browser to: `http://localhost:8501`
 
 ---
 
-## Deploying with Streamlit Cloud
-
-If you want to share the app online:
-
-1. Push this repo to GitHub
-2. Go to https://streamlit.io/cloud
-3. Click “New app” and select this repository
-4. Set the main file as `app.py` and deploy
-
----
-
 ## Files
 
 | File | Description |
